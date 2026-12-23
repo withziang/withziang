@@ -12,7 +12,7 @@ namespace profile {
 
     constexpr const char* NAME  = "Ziang Wang";
     constexpr const char* ROLE  = "Software Engineer";
-    constexpr const char* STACK = "C++, Node.js, Java";
+    constexpr const char* STACK = "C++, Node.js";
 
 }
 
